@@ -9,10 +9,16 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hospital management software for every department">
 <meta property="og:description" content="OPD, IPD, OT, lab, radiology, pharmacy, stores and billing on one patient file. Book a free demo of Trio HIMS.">
-<meta property="og:image" content="assets/share-image.jpg">
+<meta property="og:url" content="https://hims-minimal-landingpage.vercel.app/">
+<meta property="og:site_name" content="Trio HIMS">
+<meta property="og:image" content="https://hims-minimal-landingpage.vercel.app/assets/share-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="assets/trio-hims-logo.png">
+<meta property="og:image:alt" content="Trio HIMS, hospital software for every department">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: "Anek"; src: url(assets/fonts/anek-latin.woff2) format("woff2"); font-weight: 400 800; font-stretch: 75% 125%; font-display: swap; }
@@ -185,7 +191,6 @@
 
   footer { background: var(--night-deep); color: #b4c2e6; font-size: var(--t-m); line-height: 1.45; } footer a { display: inline-block; color: #fff; } footer b { color: #fff; } footer .wrap { display: flex; justify-content: space-between; gap: 40px; padding: 22px 0; }
 
-  .float { position: fixed; z-index: 25; right: 10px; bottom: 18px; width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; background: var(--wa); color: #fff; box-shadow: 0 8px 20px -6px #00103a88; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; } .float svg { width: 27px; height: 27px; } .past .float { opacity: 1; visibility: visible; } .float:hover { background: var(--wa-hi); }
   .bar { display: none; }
 
   @media (min-width: 1081px) {
@@ -194,7 +199,6 @@
     .final .lead-form .grid { grid-template-columns: repeat(6, 1fr); } .final .grid label { grid-column: span 2; } .final .lead-form .grid label:nth-child(-n+2) { grid-column: span 3; } .final .grid label:nth-child(n+3) input { padding-inline: 11px; }
     .hero .lead-form { --pad: 32px; padding-block: 28px 22px; } .hero .grid { gap: 16px; } .hero .cap h2 { font-size: 30px; }
   }
-  @media (min-width: 1440px) { .float { right: 24px; bottom: 26px; width: 60px; height: 60px; } .float svg { width: 32px; height: 32px; } }
   @media (min-width: 1700px) and (min-height: 860px) {
     :root { --wrap: 1480px; --t-h2: 50px; } body { font-size: 19.5px; } .lead-form { --fh: 48px; --fs: 18px; --fl: 16.5px; } .hero .lead-form { --pad: 40px; padding-block: 36px 28px; } .hero .grid { gap: 20px; } .hero .cap { margin-bottom: 24px; } .hero .cap h2 { font-size: 36px; } .hero .lead-form .btn { margin-top: 24px; }
     .incl b { font-size: 21px; } .incl div span { font-size: 17.5px; } .incl li { padding-inline: 24px; } .hero .ways .btn { font-size: 20px; min-height: 60px; } .hero .in { gap: 80px; } .cmp table { font-size: 21px; } .cmp thead th { font-size: 20.5px; } .cmp tbody th { font-size: 22px; } .cmp th, .cmp td { padding-inline: 32px; } .cmp .good { padding-left: 38px; } .cmp i { width: 30px; height: 30px; } .cmp i svg { width: 17px; height: 17px; } .cmp .chip img { height: 36px; } .cmp .btn { min-height: 56px; } .built li b { font-size: 25px; } .built li div > span { font-size: 19.5px; } .paper { font-size: 18.5px; } .paper h3 { font-size: 22.5px; }
@@ -210,7 +214,7 @@
   @media (max-width: 1699px) { .top nav a { padding-inline: 13.5px; } }
   @media (max-width: 1330px) { .top nav a { padding-inline: 11px; } .top .tel span { display: none; } .top .tel { width: 46px; justify-content: center; border-radius: 50%; box-shadow: 0 0 0 1px var(--rule); } }
   @media (max-width: 1330px) { :root { --foot: 118px; } .final .wrap { grid-template-columns: 1fr 540px; gap: 44px; } }
-  @media (max-width: 1240px) { :root { --gut: 32px; } .paper.abdm img { width: min(100%, 18svh); } .paper { padding-inline: 14px; } .hero .in { gap: 36px; } .incl li { padding-inline: 12px; gap: 10px; } .incl b { font-size: var(--t-m); } .incl div span { font-size: 14px; } .facts svg { display: none; } .cmp table { font-size: var(--t-m); } .cmp th, .cmp td { padding-inline: 18px; } .cmp tbody th { font-size: var(--t-m); } .cmp .good { padding-left: 24px; } .float { display: none; } .why .two, .live .two { gap: 36px; } .faq .wrap { gap: 44px; } .kinds li:last-child { display: none; } .cost { gap: 22px; } }
+  @media (max-width: 1240px) { :root { --gut: 32px; } .paper.abdm img { width: min(100%, 18svh); } .paper { padding-inline: 14px; } .hero .in { gap: 36px; } .incl li { padding-inline: 12px; gap: 10px; } .incl b { font-size: var(--t-m); } .incl div span { font-size: 14px; } .facts svg { display: none; } .cmp table { font-size: var(--t-m); } .cmp th, .cmp td { padding-inline: 18px; } .cmp tbody th { font-size: var(--t-m); } .cmp .good { padding-left: 24px; } .why .two, .live .two { gap: 36px; } .faq .wrap { gap: 44px; } .kinds li:last-child { display: none; } .cost { gap: 22px; } }
 
   @media (min-width: 1081px) and (max-width: 1330px) { .cmp table { font-size: 17px; } .cmp th, .cmp td { padding-inline: 20px; } .cmp .good { padding-inline: 26px 16px; } .cmp div span { padding-top: 3px; } .mods li { grid-template-columns: 34px 1fr; column-gap: 10px; padding-inline: 12px 8px; } .mods li svg { width: 34px; height: 34px; padding: 8px; border-radius: 10px; } }
   @media (min-width: 1081px) and (max-width: 1240px) { .mods h3 { font-size: 16px; } }
@@ -231,7 +235,7 @@
     .live .two, .faq .wrap { grid-template-columns: 1fr; gap: 28px; } .live .pic { height: clamp(220px, 56vw, 380px); } .cost { flex-direction: column; align-items: stretch; gap: 18px; padding: 24px; } .cost dl { grid-template-columns: 1fr 1fr; gap: 16px 12px; }
     .final .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 28px; max-width: 640px; } .final .ways .btn { flex: 1 1 200px; }
     footer .wrap { flex-direction: column; gap: 16px; }
-    .bar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr 1.7fr; background: #fff; border-top: 1px solid var(--rule); padding: 7px 7px calc(7px + env(safe-area-inset-bottom, 0px)); gap: 8px; } .bar .btn { min-height: 50px; padding: 5px 6px 0; font-size: var(--t-m); gap: 7px; } .bar [data-wa] svg { color: #1faa53; }
+    .bar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1.7fr; background: #fff; border-top: 1px solid var(--rule); padding: 7px 7px calc(7px + env(safe-area-inset-bottom, 0px)); gap: 8px; } .bar .btn { min-height: 50px; padding: 5px 6px 0; font-size: var(--t-m); gap: 7px; } .bar [data-wa] svg { color: #1faa53; }
     body:has(.lead-form input[type=text]:focus, .lead-form input[type=tel]:focus, .lead-form input[type=email]:focus) .bar { display: none; }
   }
   @media (max-width: 640px) {
@@ -271,6 +275,12 @@
   @media (max-width: 360px) { .top img { height: 28px; } .top .tel { font-size: var(--t-s); gap: 6px; } }
 
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, .faq details::details-content { transition: none !important; } }
+  /* round WhatsApp button: always there; on phones it steps aside while a form is on the screen */
+  .float { position: fixed; z-index: 45; right: 24px; bottom: 24px; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; text-decoration: none; box-shadow: 0 10px 24px -8px #0b3d1fa6; transition: background-color .15s, opacity .2s, visibility .2s; } .float:hover { background: #1fbd5a; } .float svg { width: 34px; height: 34px; }
+  .float span { position: absolute; right: calc(100% + 10px); top: 50%; translate: 0 -50%; padding: 8px 14px; border-radius: 10px; background: #fff; color: #14224a; font-size: 15px; font-weight: 600; line-height: 1.3; white-space: nowrap; box-shadow: 0 8px 22px -8px #0b236673; opacity: 0; visibility: hidden; transition: opacity .15s, visibility .15s; } .float:hover span, .float:focus-visible span { opacity: 1; visibility: visible; } .float:focus-visible { border-radius: 50%; }
+  @media (min-width: 1081px) and (max-width: 1400px) { .float { right: 8px; bottom: 14px; width: 50px; height: 50px; } .float svg { width: 29px; height: 29px; } }
+  @media (max-width: 1080px) { .float { right: 14px; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; } .float svg { width: 32px; height: 32px; } .float span { display: none; } .atform .float { opacity: 0; visibility: hidden; } }
+  @media (max-width: 1080px) and (max-height: 480px) { .float { bottom: 14px; } }
 </style>
 <script>document.documentElement.classList.add('js', 'atform')</script>
 </head>
@@ -626,10 +636,9 @@
   </div>
 </footer>
 
-<a class="float" data-wa href="https://wa.me/918899077077" target="_blank" rel="noopener" data-track="whatsapp" aria-label="Chat on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<a class="float" data-wa href="https://wa.me/918899077077?text=Hello%2C%20I%20want%20to%20know%20more%20about%20Trio%20HIMS%20for%20my%20hospital." target="_blank" rel="noopener" data-track="whatsapp" aria-label="Chat with us on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span aria-hidden="true">Chat with us</span></a>
 <div class="bar">
   <a class="btn btn-line" href="tel:+918899077077" data-track="call"><svg aria-hidden="true" style="color:var(--bright)"><use href="#i-phone"/></svg>Call</a>
-  <a class="btn btn-line" data-wa href="https://wa.me/918899077077" target="_blank" rel="noopener" data-track="whatsapp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chat</a>
   <a class="btn btn-main" href="#demo">Book a free demo</a>
 </div>
 
